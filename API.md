@@ -1,0 +1,7 @@
+You can find the full javadoc for the API [here](https://vivecraft.github.io/spigot-javadoc/index.html).
+
+Allows to interact with the server side of Vivecraft:
+- check if a player is playing in VR with [`isVRPlayer`](https://vivecraft.github.io/spigot-javadoc/org/vivecraft/api/VRAPI.html#isVRPlayer(org.bukkit.entity.Player))
+- get a players VR data with [`getVRPose`](https://vivecraft.github.io/spigot-javadoc/org/vivecraft/api/VRAPI.html#getVRPose(org.bukkit.entity.Player)), this includes [body part poses](https://vivecraft.github.io/spigot-javadoc/org/vivecraft/api/data/VRPose.html#getBodyPartData(org.vivecraft.api.data.VRBodyPart)), and flags if the player is in [seated mode](https://vivecraft.github.io/spigot-javadoc/org/vivecraft/api/data/VRPose.html#isSeated()) or [left handed](https://vivecraft.github.io/spigot-javadoc/org/vivecraft/api/data/VRPose.html#isLeftHanded())
+- get a payers VR data of previous ticks with [`getHistoricalVRPoses`](https://vivecraft.github.io/spigot-javadoc/org/vivecraft/api/VRAPI.html#getHistoricalVRPoses(org.bukkit.entity.Player))
+- send haptics to players with [`sendHapticPulse`](https://vivecraft.github.io/spigot-javadoc/org/vivecraft/api/VRAPI.html#sendHapticPulse(org.bukkit.entity.Player,org.vivecraft.api.data.VRBodyPart,float,float,float,float))
