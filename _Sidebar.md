@@ -1,3 +1,4 @@
 * [[Home]]
+* [[Config]]
 * [[Metadata]]
 * [[API]]
