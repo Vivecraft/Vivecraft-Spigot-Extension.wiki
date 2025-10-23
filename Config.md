@@ -4,6 +4,12 @@ Will check for new mod versions when an OP logs into the server and sends a syst
 - Config path: `general.checkForUpdate`
 - Default Value: `true`
 
+### Update Type
+What updates to notify for.  
+Options are: `RELEASE`, `BETA`, `ALPHA`  
+- Config path: `general.checkForUpdateType`
+- Default Value: `RELEASE`
+
 ### VR Only
 Set to `true` to only allow VR players to join the server.  
 If enabled, VR hotswitching will be automatically disabled.  
