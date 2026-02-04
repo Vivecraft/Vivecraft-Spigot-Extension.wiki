@@ -336,6 +336,11 @@ Allows the use of `Jump Boots` and `Climb Claws`.
 - Config path: `climbey.enabled`
 - Default Value: `false`
 
+### Climbey Climb/Jump exhaustion
+If enabled, hanging on walls with the `Climb Claws`, or jumping with the `Jump Boots` will cause exhaustion.  
+- Config path: `climbey.foodExhaustion`
+- Default Value: `true`
+
 ### Climbable Blockmode
 Specifies how the blocks in the blocklist are interpreted. Options are:  
 `DISABLED`: List is ignored. All blocks are climbable.  
@@ -366,6 +371,11 @@ Allows VR players to use teleport movement. It is recommended to leave this enab
 Disabling this only works for Vivecraft `1.3.0+` clients.  
 - Config path: `teleport.enabled`
 - Default Value: `true`
+
+### Teleport exhaustion
+If enabled, teleporting up blocks will cause exhaustion.  
+- Config path: `teleport.foodExhaustion`
+- Default Value: `false`
 
 ### Force Limit Survival Teleport range
 Enforces limited teleport range and frequency in Survival.  
