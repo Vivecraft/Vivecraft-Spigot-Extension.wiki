@@ -192,6 +192,26 @@ Message sent to a player when they get kicked because of the `VR Only` setting.
 - Config path: `messages.KickVROnly`
 - Default Value: `'This server is configured for VR players only.'`
 
+### VR Player Mode Replacement
+String to show for players in standing VR.  
+- Config path: `messages.papi.mode.VR`
+- Default Value: `'VR'`
+
+### Seated VR Player Mode Replacement
+String to show for players in seated VR.  
+- Config path: `messages.papi.mode.SeatedVR`
+- Default Value: `'Seated VR'`
+
+### NonVR Player Mode Replacement
+String to show for players not in VR.  
+- Config path: `messages.papi.mode.NonVR`
+- Default Value: `'NonVR'`
+
+### No Vivecraft Player Mode Replacement
+String to show for players that do not have Vivecraft installed.  
+- Config path: `messages.papi.mode.Vanilla`
+- Default Value: `'No Vivecraft'`
+
 # Vanilla Modifications for VR Players
 ### Creeper Swell Distance
 Distance at which creepers swell and explode for standing VR players.  
