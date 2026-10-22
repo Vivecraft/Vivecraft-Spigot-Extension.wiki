@@ -10,6 +10,11 @@ Options are: `RELEASE`, `BETA`, `ALPHA`
 - Config path: `general.checkForUpdateType`
 - Default Value: `RELEASE`
 
+### Add Comments to the Config
+Adds Comments to the config, describing what the different settings do and what the valid ranges are.  
+- Config path: `general.addConfigComments`
+- Default Value: `true`
+
 ### VR Only
 Set to `true` to only allow VR players to join the server.  
 If enabled, VR hotswitching will be automatically disabled.  
@@ -20,6 +25,13 @@ If enabled, VR hotswitching will be automatically disabled.
 Set to `true` to only allow players that have Vivecraft installed to join the server.  
 - Config path: `general.vive_only`
 - Default Value: `false`
+
+### Minimum Vivecraft Version
+Minimum Vivecraft Version that is allowed to join the Server.  
+If a player joins with a lower version, they will be kicked.  
+Format should be: X.X.X  
+- Config path: `general.minViveVersion`
+- Default Value: `''`
 
 ### Allow OPs
 Set to `true`, to allow server OPs to bypass VR/Vivecraft only settings.  
@@ -60,10 +72,16 @@ Enable this on a dedicated server when using replay mod or something similar.
 - Config path: `general.sendDataToOwner`
 - Default Value: `false`
 
-### Kick players on setting change.
+### Kick players on setting change
 Kicks players on setting changes, if they don't support updating that setting on the fly. So it forces a rejoin.  
 - Config path: `general.kickPlayersOnSettingUpdate`
 - Default Value: `false`
+
+### Wrap Player Game Mode
+Wraps the Game Mode of players with Vivecraft, to better show their block destroy progress when they are in VR.  
+This setting is here, to disable this feature, in case it causes issues with other plugins.  
+- Config path: `general.wrapPlayerGameMode`
+- Default Value: `true`
 
 # Spigot Setting Overrides
 ### Enable Spigot Setting Overrides.
@@ -192,6 +210,13 @@ Message sent to a player when they get kicked because of the `VR Only` setting.
 - Config path: `messages.KickVROnly`
 - Default Value: `'This server is configured for VR players only.'`
 
+### Minimum Vivecraft Version Kick Message
+Message sent to a player when they get kicked because of the `Minimum Vivecraft Version` setting.  
+Use `&minVersion` to access the required Vivecraft version.  
+Use `&userVersion` to access the users Vivecraft version.  
+- Config path: `messages.KickOutdatedViveVersion`
+- Default Value: `'This server is configured to only allow Vivecraft '&minVersion' and newer. You are using Vivecraft '&userVersion''`
+
 ### VR Player Mode Replacement
 String to show for players in standing VR.  
 - Config path: `messages.papi.mode.VR`
@@ -263,6 +288,21 @@ Allows VR players to bypass the vanilla block breaking check, which prevents bre
 Allows VR players to block attacks by holding their shield up, without needing to actively use it. This means they can block attacks without needing to slow down.  
 - Config path: `vrChanges.allowRoomscaleShieldBlocking`
 - Default Value: `true`
+
+### Roomscale Shield Cooldown
+Number of ticks a shield is set on cooldown for, when it is used to block something with Roomscale Shield Blocking.  
+Set to `0` to disable.  
+- Config path: `vrChanges.roomscaleShieldCooldown`
+- Default Value: `0`
+- Min: `0`
+- Max: `1000`
+
+### Min. Damage for Roomscale Shield Cooldown
+Minimum damage an attack has to have, to set a shield on cooldown when used for Roomscale Shield Blocking.  
+- Config path: `vrChanges.roomscaleShieldCooldownDamageTrigger`
+- Default Value: `3.0`
+- Min: `0.0`
+- Max: `100.0`
 
 ### Allow Attacks While Blocking
 Allows VR players to attack entities, while they are actively using a shield. (This setting does not affect roomscale shield blocking)  
